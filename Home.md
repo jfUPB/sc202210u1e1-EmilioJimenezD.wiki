@@ -1,2 +1,0 @@
-- Para la sustentacion implementé un  arreglo para simular el funcionamiento de la pantalla
-- Agregre Comentarios al codigo para que fuese mas sencillo su interpretacion
